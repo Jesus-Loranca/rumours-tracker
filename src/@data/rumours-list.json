@@ -9594,6 +9594,193 @@
 		"wrongRumourReason": ""
 	},
 	{
+		"game": "Age of Sigmar",
+		"edition": 4,
+		"category": "End of Edition Campaign",
+		"text": "Booles reaffirms his stance regarding the arrival of the Coatl for Seraphon",
+		"message": {
+			"contents": [
+				"Seraphon still getting a Coatl right?!"
+			],
+			"quotes": [
+				"We can't say too much because many things are still up in the air, but we've got full confidence in AoS\nOf course, you know how it is—these are all rumours, definitely not leaks 🤪\nMaybe all this is coming sooner than we think\nRemember, rumours are rumours, have a great day!"
+			],
+			"images": [],
+			"isReaction": true
+		},
+		"isLike": false,
+		"isThanks": true,
+		"isLoveIt": false,
+		"isSadFace": false,
+		"isConfusedFace": false,
+		"isLaughFace": false,
+		"source": [
+			"https://www.tga.community/forums/topic/22826-the-rumour-thread/?page=2062#findComment-818561"
+		],
+		"rumourmonger": "Boole",
+		"date": "2026-11-27",
+		"resolvedDate": "",
+		"legitRumour": true,
+		"wrongRumourReason": ""
+	},
+	{
+		"game": "Age of Sigmar",
+		"edition": 5,
+		"category": "New Edition",
+		"text": "Big Yahoo drops a line pointing to \"Chaos Gargant\" accompanied by a couple of pictures. This is very likely the new edition launch box",
+		"message": {
+			"contents": [
+				"SCE vs StD.\nReckon that's a chaos gargant?\n[[image-2026-11-29_1.jpg]]\n[[image-2026-11-29_2.jpg]]"
+			],
+			"quotes": [
+				""
+			],
+			"images": [
+				"image-2026-11-29_1.jpg",
+				"image-2026-11-29_2.jpg"
+			],
+			"isReaction": false
+		},
+		"isLike": false,
+		"isThanks": false,
+		"isLoveIt": false,
+		"isSadFace": false,
+		"isConfusedFace": false,
+		"isLaughFace": false,
+		"source": [
+			"https://www.tga.community/forums/topic/44679-age-of-sigmar-the-last-world-rumour-thread/?page=454#findComment-818722"
+		],
+		"rumourmonger": "Big Yahoo",
+		"date": "2026-11-29",
+		"resolvedDate": "",
+		"legitRumour": true,
+		"wrongRumourReason": ""
+	},
+	{
+		"game": "Age of Sigmar",
+		"edition": 5,
+		"category": "New Edition",
+		"text": "Right after that we get another post with a picture about the Stormcast Eternal",
+		"message": {
+			"contents": [
+				"The fortress known as Storm’s Wrath is the stronghold of the Hammer of Sigmar. It holds aloft through the mass sacrifice of souls attuned to magic. Venerated by many, citizens who witness both despair and rejoice, its fearsome garrison here to saviour or to punish those below.\n[[image-2026-11-29_3.jpg]]"
+			],
+			"quotes": [
+				""
+			],
+			"images": [
+				"image-2026-11-29_3.jpg"
+			],
+			"isReaction": false
+		},
+		"isLike": false,
+		"isThanks": false,
+		"isLoveIt": false,
+		"isSadFace": false,
+		"isConfusedFace": false,
+		"isLaughFace": false,
+		"source": [
+			"https://www.tga.community/forums/topic/44679-age-of-sigmar-the-last-world-rumour-thread/?page=454#findComment-818723"
+		],
+		"rumourmonger": "Big Yahoo",
+		"date": "2026-11-29",
+		"resolvedDate": "",
+		"legitRumour": true,
+		"wrongRumourReason": ""
+	},
+	{
+		"game": "Age of Sigmar",
+		"edition": 5,
+		"category": "New Edition",
+		"text": "Boole says the above post is exagerated and a small part taken out of context",
+		"message": {
+			"contents": [
+				"We don't think SCE would actively capture and sacrifice mortals, especially since this leak is clearly just a small part taken out of context"
+			],
+			"quotes": [
+				"The fortress known as Storm’s Wrath is the stronghold of the Hammer of Sigmar. It holds aloft through the mass sacrifice of souls attuned to magic. Venerated by many, citizens who witness both despair and rejoice, its fearsome garrison here to saviour or to punish those below.\n[[image-2026-11-29_3.jpg]]"
+			],
+			"images": [
+				"image-2026-11-29_3.jpg"
+			],
+			"isReaction": false
+		},
+		"isLike": false,
+		"isThanks": false,
+		"isLoveIt": false,
+		"isSadFace": false,
+		"isConfusedFace": false,
+		"isLaughFace": false,
+		"source": [
+			"https://www.tga.community/forums/topic/44679-age-of-sigmar-the-last-world-rumour-thread/?page=455#findComment-818755"
+		],
+		"rumourmonger": "Boole",
+		"date": "2026-11-29",
+		"resolvedDate": "",
+		"legitRumour": true,
+		"wrongRumourReason": ""
+	},
+	{
+		"game": "Age of Sigmar",
+		"edition": 5,
+		"category": "New Edition",
+		"text": "Boole provides some clarification about the SCE and how they behave in the new world",
+		"message": {
+			"contents": [
+				"No, the wizard is still not a symbol of corruption\nIn TLW, SCE actively keep their distance from CoS, constantly pushing toward the frontlines in a martyr-like manner\nMortal contact with SCE has been drastically reduced, so mortals now view anything related to SCE as a miracle, and they maintained restraint from religious fanaticism at the start of TLW\nAnd a flying fortress that, through some unknown principle, lifts off from the city, flies to the frontlines of the enemies invading CoS, and continuously strikes down with thunder, is naturally seen as a miracle as well\nSure, there are still SCE guarding cities for CoS, but they are far from what they used to be. In a way, SCE no longer actively interact with mortals, leaning more towards making amends and sacrificing themselves for their faith\nYou could say the relationship between SCE and CoS hasn't gotten worse, but a certain misalignment occurred due to the failure of the Great Ritual\nAs for what the Great Ritual is? You'll find out soon"
+			],
+			"quotes": [
+				"In AoS, having an aptitude for magic has never been considered a sign of Chaos corruption. In Tempest’s Eye, even the most ordinary citizens may possess magical abilities\nedit:Hallowheart"
+			],
+			"images": [],
+			"isReaction": false
+		},
+		"isLike": false,
+		"isThanks": false,
+		"isLoveIt": false,
+		"isSadFace": false,
+		"isConfusedFace": false,
+		"isLaughFace": false,
+		"source": [
+			"https://www.tga.community/forums/topic/44679-age-of-sigmar-the-last-world-rumour-thread/?page=456#findComment-818776"
+		],
+		"rumourmonger": "Boole",
+		"date": "2026-11-29",
+		"resolvedDate": "",
+		"legitRumour": true,
+		"wrongRumourReason": ""
+	},
+	{
+		"game": "Age of Sigmar",
+		"edition": 5,
+		"category": "New Edition",
+		"text": "Big Yahoo answers back clarifiying he cannot see the whole picture and just describes what he sees in the images he has",
+		"message": {
+			"contents": [
+				"Sounds a bit dull. Think it'd be more interesting if SCE actively nabbed mortals and caused some conflict.\nThough I'm just copying what I can see off the photos, can't be sure if I missed any bits out."
+			],
+			"quotes": [
+				"No, the wizard is still not a symbol of corruption\nIn TLW, SCE actively keep their distance from CoS, constantly pushing toward the frontlines in a martyr-like manner\nMortal contact with SCE has been drastically reduced, so mortals now view anything related to SCE as a miracle, and they maintained restraint from religious fanaticism at the start of TLW\nAnd a flying fortress that, through some unknown principle, lifts off from the city, flies to the frontlines of the enemies invading CoS, and continuously strikes down with thunder, is naturally seen as a miracle as well\nSure, there are still SCE guarding cities for CoS, but they are far from what they used to be. In a way, SCE no longer actively interact with mortals, leaning more towards making amends and sacrificing themselves for their faith\nYou could say the relationship between SCE and CoS hasn't gotten worse, but a certain misalignment occurred due to the failure of the Great Ritual\nAs for what the Great Ritual is? You'll find out soon"
+			],
+			"images": [],
+			"isReaction": false
+		},
+		"isLike": false,
+		"isThanks": false,
+		"isLoveIt": false,
+		"isSadFace": false,
+		"isConfusedFace": false,
+		"isLaughFace": false,
+		"source": [
+			"https://www.tga.community/forums/topic/44679-age-of-sigmar-the-last-world-rumour-thread/?page=456#findComment-818784"
+		],
+		"rumourmonger": "Big Yahoo",
+		"date": "2026-11-29",
+		"resolvedDate": "",
+		"legitRumour": true,
+		"wrongRumourReason": ""
+	},
+	{
 		"game": "",
 		"edition": 0,
 		"category": "",
