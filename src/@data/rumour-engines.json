@@ -12231,10 +12231,10 @@
 		},
 		"miniature": {
 			"name": "Legion of the Damned",
-			"link": "",
+			"link": "https://www.warhammer.com/en-GB/shop/kill-team-armageddon-2026-eng",
 			"image": {
-				"url": "2026-09-08-miniature.png",
-				"cdn": "https://assets.warhammer-community.com/articles/0-2026/september/wc14-09/big-autumn-preview/carousel1a-12-m2utvuyr0w.png"
+				"url": "2026-09-08-miniature.webp",
+				"cdn": "https://assets.warhammer-community.com/img/articles/0-2026/november/wc-23-11/sundaypreview-nov29-kt_02-legiondamned-xqmvnhpbua.jpg?width=1920&format=webp"
 			}
 		},
 		"tags": ["40.000", "Kill Team", "Space Marines", "Legion of the Damned"]
