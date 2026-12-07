@@ -9814,6 +9814,68 @@
 		"wrongRumourReason": ""
 	},
 	{
+		"game": "Age of Sigmar",
+		"edition": 5,
+		"category": "New Edition",
+		"text": "Big Yahoo tell us that the 8 winds of magic will be present in The Last World as lore and rules",
+		"message": {
+			"contents": [
+				"Just got back from WCW, cracking matches!\nToday's news is Winds of Magic.\nThe Core Book has loads of mentions of the Eight Winds, both for lore and rules. Looks like we'll have 8 lores we can cast freely in the future."
+			],
+			"quotes": [
+				""
+			],
+			"images": [],
+			"isReaction": false
+		},
+		"isLike": false,
+		"isThanks": false,
+		"isLoveIt": false,
+		"isSadFace": false,
+		"isConfusedFace": false,
+		"isLaughFace": false,
+		"source": [
+			"https://www.tga.community/forums/topic/44679-age-of-sigmar-the-last-world-rumour-thread/?page=469#findComment-819683"
+		],
+		"rumourmonger": "Big Yahoo",
+		"date": "2026/12/06",
+		"resolvedDate": "",
+		"legitRumour": true,
+		"wrongRumourReason": ""
+	},
+	{
+		"game": "Age of Sigmar",
+		"edition": 5,
+		"category": "New Edition",
+		"text": "He also give us a snippet about the lore from the winds of magic",
+		"message": {
+			"contents": [
+				"The folk of the Sigmarite Protectorates are taught to fear magic. They regard with suspicion those who flaunt its use. To desire the wondrous, outlandish and fantastical is seen as foolish. The mysteries of the aether are largely the province of the Collegiate Arcane, orders of mages who disapprove of any outsiders who grapple with such secrets. Yet with the Last World being replete with sorcery, magical practice remains part of the commonfolk’s daily experience—and though it is fraught with peril, the potential benefits are advantageous, perhaps even essential, to survival.\nEven the humblest peasant can, in theory, tap into the arcane forces around them. This is not achieved via direct manipulation of the Eight Winds in the manner of a wizard, but through religious folk practices fuelled by a short-term magical affinity granted by the burning, boiling or crushing of godstone. Only those of sufficient faith can harness the substance of the Heavens thus. At least, such is the claim made by the Sigmarite Church, and it is true that most who try to exploit it in this way are overcome by the arcane forces unleashed.\nAnother way of powering such minor magicking involves appeasing the ‘small spirits’ that are shaped by the Light Winds and dwell across the Last World. Sigmarite folk are taught to leave sacrifices for these curious magical beings so they may be prevailed upon to lend their aid. In a world where superstition and old wives’ tales ring true, however, disaster is never far in such exchanges. Performing a rite incorrectly can anger the spirits or unintentionally grant them licence to turn amok and wreak dark, sometimes fatal, mischief.\nThis ever-presence of magical potential leads to many superstitions. Harvest rituals that most lay preachers would decry as ungodly, alongside prayers and rituals to consecrate new vessels before they are put to use or cleanse a well of a lingering taint, are a city’s commonplace matters.\n[[image-2026-12-06_1.jpg]]"
+			],
+			"quotes": [
+				""
+			],
+			"images": [
+				"image-2026-12-06_1.jpg"
+			],
+			"isReaction": false
+		},
+		"isLike": false,
+		"isThanks": false,
+		"isLoveIt": false,
+		"isSadFace": false,
+		"isConfusedFace": false,
+		"isLaughFace": false,
+		"source": [
+			"https://www.tga.community/forums/topic/44679-age-of-sigmar-the-last-world-rumour-thread/?page=469#findComment-819685"
+		],
+		"rumourmonger": "Big Yahoo",
+		"date": "2026/12/06",
+		"resolvedDate": "",
+		"legitRumour": true,
+		"wrongRumourReason": ""
+	},
+	{
 		"game": "",
 		"edition": 0,
 		"category": "",
