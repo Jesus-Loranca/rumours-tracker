@@ -12478,5 +12478,25 @@
 			}
 		},
 		"tags": []
+	},
+	{
+		"date": "2026-12-08",
+		"resolvedDate": "",
+		"link": "https://www.warhammer-community.com/en-gb/articles/kwvj8gya/the-rumour-engine-8th-of-december/",
+		"resolvedLink": "",
+		"resolvedEvent": "",
+		"rumourEngineImage": {
+			"url": "2026-12-08.webp",
+			"cdn": "https://assets.warhammer-community.com/img/articles/0-2026/december/wc-04-12/rumour-engine-dec08-0-content-u7f8mggq4d.jpg?width=1920&format=webp"
+		},
+		"miniature": {
+			"name": "",
+			"link": "",
+			"image": {
+				"url": "2026-12-08-miniature.jpg",
+				"cdn": ""
+			}
+		},
+		"tags": []
 	}
 ]
