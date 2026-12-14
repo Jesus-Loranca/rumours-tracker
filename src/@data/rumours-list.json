@@ -9906,6 +9906,130 @@
 		"wrongRumourReason": ""
 	},
 	{
+		"game": "Age of Sigmar",
+		"edition": 5,
+		"category": "New Edition",
+		"text": "Big Yahoo give us info about the Hanzor Fiefdoms",
+		"message": {
+			"contents": [
+				"I have never seen their sword saints in battle, but I am told they are formidable—the pride of the Hanzor Fiefdoms and the epitome of martial discipline.\n[[image-2026-12-14_1.jpg]]"
+			],
+			"quotes": [
+				""
+			],
+			"images": [
+				"image-2026-12-14_1.jpg"
+			],
+			"isReaction": false
+		},
+		"isLike": false,
+		"isThanks": false,
+		"isLoveIt": false,
+		"isSadFace": false,
+		"isConfusedFace": false,
+		"isLaughFace": false,
+		"source": [
+			"https://www.tga.community/forums/topic/44679-age-of-sigmar-the-last-world-rumour-thread/?page=475#findComment-820336"
+		],
+		"rumourmonger": "Big Yahoo",
+		"date": "2026-12-14",
+		"resolvedDate": "",
+		"legitRumour": true,
+		"wrongRumourReason": ""
+	},
+	{
+		"game": "Age of Sigmar",
+		"edition": 5,
+		"category": "New Edition",
+		"text": "Another picture about the hordes of chaos",
+		"message": {
+			"contents": [
+				"IN FORSAKEN LANDS OF MYTH AND MADNESS\nTHERE IS ONLY WAR\n[[image-2026-12-14_2.jpg]]"
+			],
+			"quotes": [
+				""
+			],
+			"images": [
+				"image-2026-12-14_2.jpg"
+			],
+			"isReaction": false
+		},
+		"isLike": false,
+		"isThanks": false,
+		"isLoveIt": false,
+		"isSadFace": false,
+		"isConfusedFace": false,
+		"isLaughFace": false,
+		"source": [
+			"https://www.tga.community/forums/topic/44679-age-of-sigmar-the-last-world-rumour-thread/?page=475#findComment-820337"
+		],
+		"rumourmonger": "Big Yahoo",
+		"date": "2026-12-14",
+		"resolvedDate": "",
+		"legitRumour": true,
+		"wrongRumourReason": ""
+	},
+	{
+		"game": "Age of Sigmar",
+		"edition": 5,
+		"category": "New Edition",
+		"text": "And a lore snipper about the Edge of the Gnaw",
+		"message": {
+			"contents": [
+				"EDGE OF THE GNAW\nThe dream of many commanders of the Heldenlands is to pass beyond the Ironshod Foothills and launch a meaningful counter-attack upon the Gnaw. Particularly determined or fanatical armies have attempted an invasion of its outer reaches, establishing a beachhead in the land of the Skaven. These forces take shelter in ruins and the craters left by experimental Skaven weapons, though these are usually a temporary reprieve.\nThe Gnaw, alas, is corruption and poison. Its air is toxic, and the sands are laced with pulsing warpstone. While the Leaden Bulls and elements from several other Freeguild regiments have established a small network of outposts near Karak Bokdrun – a duardin stronghold otherwise known as Deep Delve – they are under daily assault from Skaven forces. Any attempts to move further into the Gnaw have proved disastrous, and those who seek to gain access to the region via the Ironshod Foothills or their surroundings soon find death gnashing at their heels."
+			],
+			"quotes": [
+				"Do you have something about the other grand alliances?"
+			],
+			"images": [],
+			"isReaction": false
+		},
+		"isLike": false,
+		"isThanks": false,
+		"isLoveIt": false,
+		"isSadFace": false,
+		"isConfusedFace": false,
+		"isLaughFace": false,
+		"source": [
+			"https://www.tga.community/forums/topic/44679-age-of-sigmar-the-last-world-rumour-thread/?page=475#findComment-820340"
+		],
+		"rumourmonger": "Big Yahoo",
+		"date": "2026-12-14",
+		"resolvedDate": "",
+		"legitRumour": true,
+		"wrongRumourReason": ""
+	},
+	{
+		"game": "Age of Sigmar",
+		"edition": 5,
+		"category": "New Edition",
+		"text": "And a lore post about Lords of the East",
+		"message": {
+			"contents": [
+				"LORDS OF THE EAST\nDefence of the Heldenlands’ eastern borders, including the Ironshod Foothills, falls to Verika Stahl, Marshal of the East. Stahl is famous for her preference for artillery, and her household regiments – the hard-bitten Leaden Bulls – are stationed throughout crucial regions of the Foothills alongside other Freeguild detachments. She is aided by the occasional duardin expeditionary throng sent by the Hundred Clans of Fyrepeak further north along the Chain, who answer to Queen Rhûna-Grimnir. Not all warlords respect their authority, not least the renegade Marshal Walden and his bandit army, who are permitted to exist only because they guard the pass of Red Giant’s Road so fiercely.\nAs for the Skaven, every clan lord covets the prestige that breaching the Heldenlands would bring. Most assaults are spearheaded by the Great-grand Gnawhorde, the army that serves Vizzik Skour and which is habitually led by the daemon himself or his herald, Grey Seer Gnawskritch. Klaw-Admiral Mangetail leads carcass fleets from Moulderport to menace shores near the Ironshod Foothills, and the mad Warlock Vrittak Vermun unleashes his Parasite Engines against the defenders of Embergard. In the bowels of Pesten Mound, meanwhile, the Conclave of Most Foul-Mighty Archpustulents seek the holy signs that precede them launching the crusades of filth of the Clans Pestilens."
+			],
+			"quotes": [
+				"EDGE OF THE GNAW\nThe dream of many commanders of the Heldenlands is to pass beyond the Ironshod Foothills and launch a meaningful counter-attack upon the Gnaw. Particularly determined or fanatical armies have attempted an invasion of its outer reaches, establishing a beachhead in the land of the Skaven. These forces take shelter in ruins and the craters left by experimental Skaven weapons, though these are usually a temporary reprieve.\nThe Gnaw, alas, is corruption and poison. Its air is toxic, and the sands are laced with pulsing warpstone. While the Leaden Bulls and elements from several other Freeguild regiments have established a small network of outposts near Karak Bokdrun – a duardin stronghold otherwise known as Deep Delve – they are under daily assault from Skaven forces. Any attempts to move further into the Gnaw have proved disastrous, and those who seek to gain access to the region via the Ironshod Foothills or their surroundings soon find death gnashing at their heels."
+			],
+			"images": [],
+			"isReaction": false
+		},
+		"isLike": false,
+		"isThanks": false,
+		"isLoveIt": false,
+		"isSadFace": false,
+		"isConfusedFace": false,
+		"isLaughFace": false,
+		"source": [
+			"https://www.tga.community/forums/topic/44679-age-of-sigmar-the-last-world-rumour-thread/?page=475#findComment-820343"
+		],
+		"rumourmonger": "Big Yahoo",
+		"date": "2026-12-14",
+		"resolvedDate": "",
+		"legitRumour": true,
+		"wrongRumourReason": ""
+	},
+	{
 		"game": "",
 		"edition": 0,
 		"category": "",
