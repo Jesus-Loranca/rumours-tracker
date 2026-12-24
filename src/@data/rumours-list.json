@@ -10030,6 +10030,42 @@
 		"wrongRumourReason": ""
 	},
 	{
+		"game": "Age of Sigmar",
+		"edition": 4,
+		"category": "End of Edition Campaign",
+		"text": "A couple of interactions from Whitefang back me up point to the rumour engine quoted being part of the bone giant and from Soulblight Gravelords",
+		"message": {
+			"contents": [
+				"Seems to share some motifs with Soulblight Gravelords:\n[[image-2026-12-22_1.png]]",
+				"Very big very dead."
+			],
+			"quotes": [
+				"",
+				"Bit late for a Christmas tree bauble, so I'll go with a bomb?\n[[image-2026-12-24_1.webp]]"
+			],
+			"images": [
+				"image-2026-12-22_1.png",
+				"image-2026-12-24_1.webp"
+			],
+			"isReaction": false
+		},
+		"isLike": false,
+		"isThanks": false,
+		"isLoveIt": false,
+		"isSadFace": false,
+		"isConfusedFace": false,
+		"isLaughFace": false,
+		"source": [
+			"https://www.tga.community/forums/topic/22826-the-rumour-thread/?page=2100#findComment-821134",
+			"https://www.tga.community/forums/topic/22826-the-rumour-thread/?page=2102#findComment-821251"
+		],
+		"rumourmonger": "Whitefang back me up",
+		"date": "2026-12-22",
+		"resolvedDate": "",
+		"legitRumour": true,
+		"wrongRumourReason": ""
+	},
+	{
 		"game": "",
 		"edition": 0,
 		"category": "",
